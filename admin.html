@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Complaint administration | COMSATS University Islamabad</title>
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="stylesheet" href="assets/style.css?v=2">
+</head>
+<body class="app" hidden>
+  <aside class="sidebar">
+    <div class="brand">
+      <img src="assets/logo.png" alt="" width="44" height="44">
+      <div>
+        <strong>COMSATS UNIVERSITY</strong>
+        <span>Sahiwal Campus</span>
+      </div>
+    </div>
+    <nav aria-label="Main">
+      <a href="#complaints"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg?v=2#list"/></svg>Complaints</a>
+      <a href="#summary"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg?v=2#report"/></svg>Summary report</a>
+    </nav>
+    <div class="account">
+      <strong id="user-name"></strong>
+      <span id="user-detail"></span>
+      <button class="link" id="logout"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg?v=2#exit"/></svg>Sign out</button>
+    </div>
+  </aside>
+
+  <main>
+    <p class="message" id="page-message" role="status" hidden></p>
+
+    <section id="complaints">
+      <header class="page-header">
+        <div>
+          <h1>Complaints</h1>
+          <p>Review the problems students report and update their progress.</p>
+        </div>
+      </header>
+      <div class="stats" id="status-cards" role="group" aria-label="Filter by status"></div>
+      <form id="filters" class="filters">
+        <select name="category" aria-label="Category">
+          <option value="">All categories</option>
+        </select>
+      </form>
+      <div id="complaint-list"></div>
+    </section>
+
+    <section id="summary" hidden>
+      <header class="page-header">
+        <div>
+          <h1>Summary report</h1>
+          <p id="report-date"></p>
+        </div>
+      </header>
+      <div id="report"></div>
+    </section>
+  </main>
+
+  <dialog id="detail" aria-labelledby="detail-title"></dialog>
+  <script type="module" src="assets/admin.js?v=2"></script>
+</body>
+</html>

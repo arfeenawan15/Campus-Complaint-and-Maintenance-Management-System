@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My complaints | COMSATS University Islamabad</title>
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="stylesheet" href="assets/style.css?v=2">
+</head>
+<body class="app" hidden>
+  <aside class="sidebar">
+    <div class="brand">
+      <img src="assets/logo.png" alt="" width="44" height="44">
+      <div>
+        <strong>COMSATS UNIVERSITY</strong>
+        <span>Sahiwal Campus</span>
+      </div>
+    </div>
+    <nav aria-label="Main">
+      <a href="#complaints"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg?v=2#list"/></svg>My complaints</a>
+      <a href="#new"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg?v=2#plus"/></svg>New complaint</a>
+    </nav>
+    <div class="account">
+      <strong id="user-name"></strong>
+      <span id="user-detail"></span>
+      <button class="link" id="logout"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg?v=2#exit"/></svg>Sign out</button>
+    </div>
+  </aside>
+
+  <main>
+    <p class="message" id="page-message" role="status" hidden></p>
+
+    <section id="complaints">
+      <header class="page-header">
+        <div>
+          <h1>My complaints</h1>
+          <p>Welcome, <span id="welcome-name"></span></p>
+        </div>
+        <a class="button primary" href="#new">New complaint</a>
+      </header>
+      <div class="stats" id="status-cards" role="group" aria-label="Filter by status"></div>
+      <div id="complaint-list"></div>
+    </section>
+
+    <section id="new" hidden>
+      <header class="page-header">
+        <div>
+          <h1>New complaint</h1>
+          <p>Give enough detail for the maintenance team to find the problem.</p>
+        </div>
+      </header>
+      <div class="columns">
+      <form id="complaint-form" class="form card">
+        <p class="message" role="alert" hidden></p>
+        <label>Category
+          <select name="category_id" required></select>
+          <small id="category-hint"></small>
+        </label>
+        <label>Title
+          <input name="title" minlength="5" maxlength="120" placeholder="Projector not working" required>
+        </label>
+        <label>Location
+          <input name="location" minlength="3" maxlength="120" placeholder="Academic Block A, Room 204" required>
+        </label>
+        <label>Description
+          <textarea name="description" rows="5" minlength="10" maxlength="2000" placeholder="What is wrong, and since when?" required></textarea>
+        </label>
+        <div class="actions">
+          <button class="button primary">Submit complaint</button>
+          <a class="button" href="#complaints">Cancel</a>
+        </div>
+      </form>
+      <aside class="card">
+        <h2>What happens next</h2>
+        <ol class="steps">
+          <li><span class="status" data-status="Pending">Pending</span><p>Your complaint gets a ticket number and waits for the admin to review it.</p></li>
+          <li><span class="status" data-status="In Progress">In Progress</span><p>The problem is being worked on.</p></li>
+          <li><span class="status" data-status="Resolved">Resolved</span><p>The problem is fixed. Open the complaint to read any remarks.</p></li>
+          <li><span class="status" data-status="Rejected">Rejected</span><p>The complaint was closed without a repair. Open it to read any remarks.</p></li>
+        </ol>
+      </aside>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="detail" aria-labelledby="detail-title"></dialog>
+  <script type="module" src="assets/student.js?v=2"></script>
+</body>
+</html>

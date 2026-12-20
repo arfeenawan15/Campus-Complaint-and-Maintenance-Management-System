@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in | Campus Complaints | COMSATS University Islamabad</title>
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="stylesheet" href="assets/style.css?v=2">
+</head>
+<body class="login">
+  <header class="login-intro">
+    <div>
+      <img src="assets/logo.png" alt="" width="92" height="92">
+      <p class="university">COMSATS UNIVERSITY ISLAMABAD</p>
+      <p class="campus">Sahiwal Campus</p>
+      <h1>Campus Complaint and Maintenance System</h1>
+      <p>Report a problem on campus and follow it until it is resolved.</p>
+    </div>
+  </header>
+
+  <main class="login-main">
+    <form id="login-form" class="form">
+      <h2>Sign in</h2>
+      <p class="message" role="alert" hidden></p>
+      <fieldset>
+        <legend>Sign in as</legend>
+        <div class="segments">
+          <label><input type="radio" name="role" value="student" checked><span>Student</span></label>
+          <label><input type="radio" name="role" value="admin"><span>Admin</span></label>
+        </div>
+      </fieldset>
+      <label>Email
+        <input type="email" name="email" autocomplete="username" required>
+      </label>
+      <label>Password
+        <input type="password" name="password" autocomplete="current-password" required>
+      </label>
+      <button class="button primary">Sign in</button>
+      <p class="muted" id="register-link">New student? <a href="#register">Create an account</a></p>
+    </form>
+
+    <form id="register-form" class="form" hidden>
+      <h2>Create a student account</h2>
+      <p class="message" role="alert" hidden></p>
+      <label>Full name
+        <input name="name" minlength="2" maxlength="80" autocomplete="name" required>
+      </label>
+      <label>Registration number
+        <input name="reg_no" minlength="3" maxlength="60" placeholder="CUI/FA23-BSE-012/SWL" required>
+      </label>
+      <label>Email
+        <input type="email" name="email" maxlength="120" autocomplete="username" required>
+      </label>
+      <label>Password
+        <input type="password" name="password" minlength="6" autocomplete="new-password" required>
+        <small>At least 6 characters</small>
+      </label>
+      <button class="button primary">Create account</button>
+      <p class="muted">Already registered? <a href="#login">Sign in</a></p>
+    </form>
+  </main>
+
+  <script type="module" src="assets/login.js?v=2"></script>
+</body>
+</html>

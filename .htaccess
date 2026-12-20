@@ -1,0 +1,4 @@
+# Browsers must check for a newer copy of each file, so an update never mixes old and new files.
+<IfModule mod_headers.c>
+  Header set Cache-Control "no-cache" "expr=%{REQUEST_URI} =~ m#\.(html|js|css|svg)$# || %{REQUEST_URI} =~ m#/$#"
+</IfModule>
