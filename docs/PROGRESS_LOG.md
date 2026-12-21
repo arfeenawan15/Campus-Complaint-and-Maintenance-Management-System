@@ -1,6 +1,6 @@
 # Project Progress Log (3-day sprint)
 
-Team: Muhammad Anwar ul Arfeen, FA23-BSE-097 (individual project). Dates are the sprint days, not calendar dates.
+Team: Muhammad Anwar ul Arfeen, CUI/FA23-BSE-097-B/SWL (individual project). Day 1 = 17 December, Day 2 = 18 December, Day 3 = 19 December 2026.
 
 ## Planned vs. actual
 
